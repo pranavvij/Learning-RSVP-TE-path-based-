@@ -1,0 +1,6 @@
+# Multi-Commodity Flow Problem — Python Dependencies
+
+scipy>=1.11.0        # LP solver (linprog / HiGHS backend)
+networkx>=3.2        # Graph construction and drawing
+matplotlib>=3.8.0    # Visualisation
+numpy>=1.26.0        # Array operations (transitively required by scipy/matplotlib)
